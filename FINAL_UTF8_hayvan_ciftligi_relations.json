@@ -1,0 +1,323 @@
+[
+  {
+    "character_1": "Napoléon",
+    "character_2": "Snowball",
+    "edge_weight": 203,
+    "simplified_relation_count": 8,
+    "relations": [
+      "İkisi de Bay Jones tarafından yetiştirilen yetenekli genç erkek domuzlardır.",
+      "Ayaklanma için diğer hayvanları eğitme ve örgütleme işine katıldılar.",
+      "Hayvan Çiftliği'nin başlangıçtaki lider figürleridir.",
+      "Yedi Emri yazma sürecinde birlikte çalıştılar.",
+      "Napoléon iri, sert bakışlı ve az konuşan ama istediğini yaptıran bir domuzdur.",
+      "Snowball, Napoléon'a göre daha canlı, yaratıcı ve iyi bir konuşmacıdır.",
+      "Snowball'un kişiliği Napoléon kadar sağlam değildir.",
+      "Her ikisi de domuz ırkına mensup olup çiftliğin en zekileri arasındadır."
+    ]
+  },
+  {
+    "character_1": "Napoléon",
+    "character_2": "Squealer",
+    "edge_weight": 135,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Her ikisi de domuzdur ve çiftlik yönetiminde önemli roller oynarlar.",
+      "Napoléon irikıyım, sert bakışlı ve az konuşan ama istediğini aldıran bir liderdir.",
+      "Squealer tombalak, yerinde duramayan ve şirret sesli bir domuzdur.",
+      "Squealer çok parlak ve inandırıcı bir konuşmacıdır, 'karayı ak yapar' diye bilinir.",
+      "Squealer, Yedi Emri yazarken Snowball ve Napoléon'a yardımcı olmuştur.",
+      "Squealer, Napoléon'un fikirlerini ve kararlarını diğer hayvanlara ikna edici bir şekilde açıklayan propagandacısıdır.",
+      "Napoléon, çiftlikteki otoriter gücü temsil eder.",
+      "Squealer, Napoléon'un politikalarının halka ulaşmasındaki kilit iletişimcidir."
+    ]
+  },
+  {
+    "character_1": "Boxer",
+    "character_2": "Clover",
+    "edge_weight": 114,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Her ikisi de çiftlikte yük çeken atlardır.",
+      "Genellikle birlikte hareket ederler, ahıra birlikte girerler.",
+      "Clover orta yaşlı, iriyarı ve anaç bir kısraktır.",
+      "Boxer yaklaşık iki metre boyunda, çok iri ve güçlü bir attır.",
+      "Boxer zeki olmasa da sağlam kişiliği ve inanılmaz çalışkanlığıyla tanınır.",
+      "Clover, dördüncü tayını doğurduktan sonra eski endamını kaybetmiştir.",
+      "İkisi de küçük hayvanlara zarar vermemek için dikkatlice yürürler.",
+      "Birbirlerine arkadaşça bir bağlılık ve güven sergilerler."
+    ]
+  },
+  {
+    "character_1": "Boxer",
+    "character_2": "Napoléon",
+    "edge_weight": 98,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Napoléon çiftliğin lideri pozisyonundadır.",
+      "Boxer ise çiftliğin en sadık ve çalışkan hayvanlarından biridir.",
+      "Boxer, insanları anımsatan eşyaları yok ederek devrime olan bağlılığını gösterir.",
+      "Napoléon, devrimden sonra mısır ve peksimet dağıtarak liderliğini pekiştirir.",
+      "Boxer, fiziksel gücünü devrimin amaçları doğrultusunda kullanır (bira fıçısını parçalamak gibi).",
+      "Napoléon hayvanları toplantıya çağırarak liderlik görevini sürdürür.",
+      "Boxer, Napoléon'un liderliğine ve domuzların koyduğu kurallara büyük bir sadakatle bağlıdır.",
+      "Napoléon, Boxer'ın sarsılmaz sadakati ve gücünden faydalanır."
+    ]
+  },
+  {
+    "character_1": "Bay Jones",
+    "character_2": "Snowball",
+    "edge_weight": 91,
+    "simplified_relation_count": 7,
+    "relations": [
+      "Snowball, Bay Jones'un yetiştirdiği genç bir domuzdur.",
+      "Bay Jones, Snowball'u satmak amacıyla beslemiştir.",
+      "Snowball, Jones'un mülkiyetindeki bir hayvandır.",
+      "Jones'un çiftliğinde yaşamıştır.",
+      "Snowball, domuzların en yeteneklilerindendir.",
+      "Snowball, devrime hazırlık sürecinde hayvanları eğitme ve örgütleme görevini üstlenmiştir.",
+      "Snowball, Jones'un çiftliğine karşı ayaklanmayı öngören liderlerden biridir."
+    ]
+  },
+  {
+    "character_1": "Bay Jones",
+    "character_2": "Napoléon",
+    "edge_weight": 84,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Napoléon, Bay Jones tarafından yetiştirilen genç bir domuzdur.",
+      "Bay Jones, Napoléon'u satmak amacıyla beslemiştir.",
+      "Napoléon, Jones'un mülkiyetindeki bir hayvandır.",
+      "Jones'un çiftliğinde yaşamıştır.",
+      "Napoléon, domuzların en yeteneklilerindendir.",
+      "Napoléon, devrime hazırlık sürecinde hayvanları eğitme ve örgütleme görevini üstlenmiştir.",
+      "Napoléon, Jones'un çiftliğine karşı ayaklanmayı öngören liderlerden biridir.",
+      "Napoléon, çiftlikteki tek Berkshire domuzudur."
+    ]
+  },
+  {
+    "character_1": "Snowball",
+    "character_2": "Squealer",
+    "edge_weight": 77,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Snowball ve Squealer, Hayvan Çiftliği'nde yaşayan domuzlardır.",
+      "Her ikisi de besi domuzudur.",
+      "Squealer, domuzlar arasında tanınan biridir.",
+      "Snowball, iyi laf yapan ve yaratıcı bir domuzdur.",
+      "Squealer, parlak ve ikna edici bir konuşmacıdır.",
+      "Yedi Emir'in duvara yazılmasında iş birliği yapmışlardır.",
+      "Snowball merdivene tırmanırken Squealer boya kutusunu tutarak ona yardımcı olmuştur.",
+      "Squealer, Yedi Emir'in yazılması sırasında Snowball'ın altında bir konumda bulunmuştur."
+    ]
+  },
+  {
+    "character_1": "Benjamin",
+    "character_2": "Clover",
+    "edge_weight": 64,
+    "simplified_relation_count": 9,
+    "relations": [
+      "Benjamin bir eşek, Clover ise bir kısraktır.",
+      "Her ikisi de Hayvan Çiftliği'nde yaşayan hayvanlardır.",
+      "Çiftliğe birlikte girerek yakınlıklarını göstermişlerdir.",
+      "Benjamin, çiftliğin en yaşlı ve huysuz hayvanıdır.",
+      "Clover, orta yaşlı ve anaç bir karakterdir.",
+      "Benjamin, domuzlar kadar iyi okuma yeteneğine sahiptir.",
+      "Clover, alfabeyi öğrenmiş ancak kelimeleri sökememektedir.",
+      "Benjamin, okuma yeteneğini kullanmaktan kaçınır ve okumaya değer bir şey görmez.",
+      "Okuryazarlık seviyesi Benjamin'in Clover'dan daha yüksektir."
+    ]
+  },
+  {
+    "character_1": "Boxer",
+    "character_2": "Squealer",
+    "edge_weight": 64,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Squealer, domuzların ayrıcalıklarını Boxer ve diğer hayvanlara meşrulaştırır.",
+      "Boxer, Napoléon'a koşulsuz bağlıdır ve Squealer'ın manipülasyonlarına karşı savunmasızdır.",
+      "Squealer, Boxer'ın çalışkanlığını ve sloganını diğer hayvanları motive etmek için kullanır.",
+      "Squealer, hayvanları, domuzların kurallara aykırı davranışlarına ikna eder.",
+      "Squealer, zor koşullara rağmen hayvanları çalışmaya teşvik eden söylevler verirken Boxer örnek teşkil eder.",
+      "Boxer, sorgulamak yerine 'Napoléon her zaman haklıdır!' diyerek Squealer'ın açıklamalarını kabul eder.",
+      "Squealer, propaganda yoluyla düzeni sağlarken, Boxer çalışmaya odaklanmıştır.",
+      "Squealer'ın sözleri, Boxer'ın fiziksel emeği üzerinden hayvanların moralini yüksek tutmaya çalışır."
+    ]
+  },
+  {
+    "character_1": "Bay Frederick",
+    "character_2": "Napoléon",
+    "edge_weight": 63,
+    "simplified_relation_count": 7,
+    "relations": [
+      "Napoléon, Bay Frederick ile ticari anlaşma olasılığını değerlendirir.",
+      "Bay Frederick, Hayvan Çiftliği'nin komşu çiftlik sahiplerinden biridir.",
+      "Napoléon, Frederick ile stratejik ilişkiler kurmaya çalışır.",
+      "Frederick, Napoléon'un dış politika seçeneklerinden biridir.",
+      "Napoléon, Frederick ile asla aynı anda anlaşma yapmama politikası izler.",
+      "Frederick, Hayvan Çiftliği'nin dış dünya ile ilişkilerinde bir faktördür.",
+      "İkisi arasında potansiyel bir iş birliği veya rekabet ilişkisi bulunur."
+    ]
+  },
+  {
+    "character_1": "Benjamin",
+    "character_2": "Boxer",
+    "edge_weight": 58,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Benjamin, Boxer'ın çalışkanlığına ve gücüne hayrandır.",
+      "Boxer, çiftliğin en çalışkan hayvanıdır.",
+      "Benjamin, çiftliğin en yaşlı ve en huysuzudur.",
+      "İkisi Pazar günlerini sessizce birlikte geçirir.",
+      "Benjamin, Boxer'a karşı gizli bir sevgi besler.",
+      "Boxer'ın saflığı Benjamin'in bilgeliğiyle tezat oluşturur.",
+      "Aralarında özel, sözel olmayan bir bağ vardır.",
+      "Benjamin, Boxer'ın karakterine saygı duyar."
+    ]
+  },
+  {
+    "character_1": "Bay Whymper",
+    "character_2": "Napoléon",
+    "edge_weight": 57,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Bay Whymper, Napoléon'un dış işler aracısıdır.",
+      "Napoléon, Whymper aracılığıyla insanlarla ticaret yapar.",
+      "Whymper, Napoléon'dan düzenli olarak talimat alır.",
+      "Napoléon, Whymper'ı dış dünya ile çiftlik arasında köprü kurması için görevlendirir.",
+      "Bu ilişki, Napoléon'un dış kontrolünü temsil eder.",
+      "Whymper, Napoléon'un emirlerini uygulayan bir vekildir.",
+      "Napoléon, devrim ilkelerine aykırı olarak Whymper'dan yararlanır.",
+      "Whymper, Hayvan Çiftliği'nin ekonomik faaliyetlerine aracılık eder."
+    ]
+  },
+  {
+    "character_1": "Boxer",
+    "character_2": "Snowball",
+    "edge_weight": 54,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Snowball insan giysilerini reddeden bir ideoloji sunar.",
+      "Boxer, Snowball'ın bu ideolojisine hemen uyum sağlar.",
+      "Boxer, Snowball'ın liderliğini ve kurallarını kabul eder.",
+      "Snowball, hayvanların insana benzeyen her şeyden arınmasını ister.",
+      "Boxer, şapkasını ateşe atarak Snowball'ın çağrısına yanıt verir.",
+      "İkisi de insan yaşam tarzının reddini temsil eder.",
+      "Boxer, Snowball'ın devrimci ilkelerine bağlılığını gösterir.",
+      "Snowball yönlendirici, Boxer ise uygulayıcı roldedir."
+    ]
+  },
+  {
+    "character_1": "Bay Frederick",
+    "character_2": "Bay Pilkington",
+    "edge_weight": 49,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Komşu çiftliklerin sahipleri olarak birbirlerine düşmandırlar.",
+      "Aralarında derin bir nefret ve anlaşmazlık vardır.",
+      "Hayvan Çiftliği'ndeki devrimden dolayı ortak bir korku paylaşırlar.",
+      "Kendi hayvanlarını isyandan korumak için işbirliği yaparlar.",
+      "Hayvan Çiftliği hakkında olumsuz söylentiler yayarlar.",
+      "Birbirlerinden farklı karakterlere sahiptirler (biri kurnaz, diğeri rahat).",
+      "Kendi çıkarları bile onları birleştiremez.",
+      "Hayvan Çiftliği'nin varlığına karşı ortak bir duruş sergilerler."
+    ]
+  },
+  {
+    "character_1": "Bay Pilkington",
+    "character_2": "Napoléon",
+    "edge_weight": 47,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Napoléon, Bay Pilkington ile potansiyel ticari anlaşmalar yapar.",
+      "Napoléon, Pilkington'u Bay Frederick'e karşı bir denge unsuru olarak kullanır.",
+      "Pilkington, Hayvan Çiftliği'nin varlığını ve başarısını kabul etmiştir.",
+      "Başlangıçta düşmanca olan tavırlar zamanla değişmiştir.",
+      "Napoléon, çiftliğin dış dünya ile ilişkilerini yönetir.",
+      "Pilkington, Hayvan Çiftliği'ne karşı 'Beylik Çiftlik' adını kullanır.",
+      "İkisi arasında diplomatik ve ekonomik bir gerilim mevcuttur.",
+      "Bu ilişki, Hayvan Çiftliği'nin uluslararası tanınma sürecini yansıtır."
+    ]
+  },
+  {
+    "character_1": "Bay Jones",
+    "character_2": "Boxer",
+    "edge_weight": 46,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Boxer, Bay Jones'un eski sahibi olduğu bir hayvandır.",
+      "Jones'un yönetimi altında çiftlikte çalışmıştır.",
+      "Jones, Boxer'ın da maruz kaldığı baskının sembolüdür.",
+      "Boxer, Jones'a karşı gerçekleşen isyanın bir parçasıdır.",
+      "Jones'un devrilmesi, Boxer için özgürlüğün başlangıcıdır.",
+      "Jones, Boxer'ın eski sömürücüsü olarak tasvir edilir.",
+      "Bu ilişki, devrim öncesi baskıcı rejimi temsil eder.",
+      "Boxer, Jones'un kötü yönetimine karşı tepki duyan hayvanlardandır."
+    ]
+  },
+  {
+    "character_1": "Benjamin",
+    "character_2": "Muriel",
+    "edge_weight": 41,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Aynı anda sahnede görünürler.",
+      "Çiftlik hayvanlarındandır.",
+      "Muriel okuryazardır.",
+      "Benjamin yaşlı ve huysuzdur.",
+      "Benjamin alaycı ve gerçekçidir.",
+      "İkisi de çiftlikte daha bilinçli hayvanlar arasındadır.",
+      "Diğer hayvanlar gibi kolay kandırılmazlar.",
+      "Olaylara gözlemci konumundadırlar."
+    ]
+  },
+  {
+    "character_1": "Bay Jones",
+    "character_2": "Squealer",
+    "edge_weight": 38,
+    "simplified_relation_count": 8,
+    "relations": [
+      "Bay Jones, Hayvan Çiftliği'nin eski sahibidir.",
+      "Squealer, devrimin öncülerinden ve propaganda lideridir.",
+      "Squealer, Bay Jones'un yönetimini deviren hareketin bir parçasıdır.",
+      "Squealer, hayvanları Bay Jones'a karşı kışkırtmıştır.",
+      "Squealer, yeni düzenin sözcüsü olarak Bay Jones'un geçmişini silmeye çalışır.",
+      "Bay Jones'un yokluğu, Squealer'ın gücünün artmasına zemin hazırlar.",
+      "Squealer, Bay Jones'un iktidardayken uyguladığı sistemin karşıtıdır.",
+      "Squealer, hayvanları Bay Jones'a olan bağlılıktan uzaklaştırır."
+    ]
+  },
+  {
+    "character_1": "Clover",
+    "character_2": "Napoléon",
+    "edge_weight": 35,
+    "simplified_relation_count": 9,
+    "relations": [
+      "Napoléon, Hayvan Çiftliği'nin lideridir.",
+      "Clover, sıradan, anaç bir işçi hayvandır.",
+      "Clover, Napoléon'un koyduğu kurallara bağlı kalmaya çalışır.",
+      "Napoléon'un eylemleri, Clover'da şüphe uyandırır.",
+      "Clover, Yedi Emir'in Napoléon tarafından değiştirildiğinden şüphelenir.",
+      "Napoléon, gücünü pekiştirmek için kuralları manipüle ederken, Clover bu manipülasyonu sezmeye çalışır.",
+      "Clover, Napoléon'un diktatörlüğüne karşı pasif bir şekilde şüphe duyan karakteri temsil eder.",
+      "Napoléon, Clover'ın temsil ettiği eski devrim ideallerinden uzaklaşmıştır.",
+      "Napoléon, Clover ve diğer hayvanlar üzerinde tam bir otorite kurmuştur."
+    ]
+  },
+  {
+    "character_1": "Clover",
+    "character_2": "Squealer",
+    "edge_weight": 31,
+    "simplified_relation_count": 9,
+    "relations": [
+      "Clover, Yedi Emir'in değiştiğini fark eder.",
+      "Squealer, domuzların eylemlerini hayvanlara açıklar ve haklı çıkarır.",
+      "Clover, Squealer'ın açıklamalarına karşı şüphe duyar.",
+      "Squealer, Clover'ın ve diğer hayvanların belleklerini manipüle eder.",
+      "Squealer, yasaklanan davranışları meşrulaştırır.",
+      "Clover, kuralların değiştirildiğini hissederken, Squealer bunun böyle olmadığını iddia eder.",
+      "Squealer, zekasıyla Clover'ın safiyetini kullanır.",
+      "Squealer, domuzların ayrıcalıklarını savunur.",
+      "Clover, Squealer'ın yalanlarına inanmak zorunda kalan birçok hayvandan biridir."
+    ]
+  }
+]
